@@ -1,3 +1,229 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "occ-1",
+      "imageUrl": "https://images.unsplash.com/photo-1708133302586-2ffca3db5553?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3ZWRkaW5nJTIwc2FuZ2VldHxlbnwwfHx8fDE3NTg4Nzg3MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding sangeet"
+    },
+    {
+      "id": "occ-2",
+      "imageUrl": "https://images.unsplash.com/photo-1637589274892-9bc2d5200eab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvZmZpY2UlMjBjYXN1YWx8ZW58MHx8fHwxNzU4ODc4NzI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office casual"
+    },
+    {
+      "id": "occ-3",
+      "imageUrl": "https://images.unsplash.com/photo-1678806054767-e2b4e6a2e763?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmZXN0aXZhbCUyMGRpd2FsaXxlbnwwfHx8fDE3NTg4Nzg3MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "festival diwali"
+    },
+    {
+      "id": "occ-4",
+      "imageUrl": "https://images.unsplash.com/photo-1704564872119-0e6b4ff0d7e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2NrdGFpbCUyMHBhcnR5fGVufDB8fHx8MTc1ODc5Nzg4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cocktail party"
+    },
+    {
+      "id": "occ-5",
+      "imageUrl": "https://images.unsplash.com/photo-1613425653628-23fd58c3c2b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiZWFjaCUyMHZhY2F0aW9ufGVufDB8fHx8MTc1ODg3ODcyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach vacation"
+    },
+    {
+      "id": "occ-6",
+      "imageUrl": "https://images.unsplash.com/photo-1597489276061-bc12248f4544?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxicnVuY2glMjBkYXRlfGVufDB8fHx8MTc1ODg3ODcyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brunch date"
+    },
+    {
+      "id": "occ-7",
+      "imageUrl": "https://images.unsplash.com/photo-1591954426313-5e47d525428d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmb3JtYWwlMjBnYWxhfGVufDB8fHx8MTc1ODg3ODcyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "formal gala"
+    },
+    {
+      "id": "occ-8",
+      "imageUrl": "https://images.unsplash.com/photo-1570872626485-d8ffea69f463?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxuaWdodCUyMGNsdWJ8ZW58MHx8fHwxNzU4ODE1NjE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "night club"
+    },
+    {
+      "id": "occ-9",
+      "imageUrl": "https://images.unsplash.com/photo-1615927107613-d59c2499ba05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyb2FkJTIwdHJpcHxlbnwwfHx8fDE3NTg4Njc1MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "road trip"
+    },
+    {
+      "id": "occ-10",
+      "imageUrl": "https://images.unsplash.com/photo-1655638629302-f61247552f56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxnYXJkZW4lMjBwYXJ0eXxlbnwwfHx8fDE3NTg4MjkzNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "garden party"
+    },
+    {
+      "id": "occ-11",
+      "imageUrl": "https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcnQlMjBnYWxsZXJ5fGVufDB8fHx8MTc1ODc5MDEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art gallery"
+    },
+    {
+      "id": "occ-12",
+      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bXVzaWMlMjBmZXN0aXZhbHxlbnwwfHx8fDE3NTg4MDk0MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "music festival"
+    },
+    {
+      "id": "occ-13",
+      "imageUrl": "https://images.unsplash.com/photo-1758545459901-5befb46c799e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWxpZ2lvdXMlMjBjZXJlbW9ueXxlbnwwfHx8fDE3NTg4Nzg3MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "religious ceremony"
+    },
+    {
+      "id": "occ-14",
+      "imageUrl": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YnVzaW5lc3MlMjBjb25mZXJlbmNlfGVufDB8fHx8MTc1ODgzNDMxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business conference"
+    },
+    {
+      "id": "occ-15",
+      "imageUrl": "https://images.unsplash.com/photo-1541014871-22a89a9281e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmYW1pbHklMjByZXVuaW9ufGVufDB8fHx8MTc1ODg3ODcyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family reunion"
+    },
+    {
+      "id": "outfit-1",
+      "imageUrl": "https://images.unsplash.com/photo-1756483510805-6d99a623de83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlbGVnYW50JTIwbGVoZW5nYXxlbnwwfHx8fDE3NTg4Nzg3MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elegant lehenga"
+    },
+    {
+      "id": "outfit-2",
+      "imageUrl": "https://images.unsplash.com/photo-1637641185564-9edb317d6f65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaGljJTIwYmxhemVyfGVufDB8fHx8MTc1ODg3ODcyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chic blazer"
+    },
+    {
+      "id": "outfit-3",
+      "imageUrl": "https://images.unsplash.com/photo-1662893992324-397132d77dbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbmFya2FsaSUyMHN1aXR8ZW58MHx8fHwxNzU4NzkxMDE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anarkali suit"
+    },
+    {
+      "id": "outfit-4",
+      "imageUrl": "https://images.unsplash.com/photo-1652501089372-98938d79006e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb2NrdGFpbCUyMGRyZXNzfGVufDB8fHx8MTc1ODg3NDUwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cocktail dress"
+    },
+    {
+      "id": "outfit-5",
+      "imageUrl": "https://images.unsplash.com/photo-1692220438343-d054c8b7d7c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYXhpJTIwZHJlc3N8ZW58MHx8fHwxNzU4ODc4NzI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "maxi dress"
+    },
+    {
+      "id": "outfit-6",
+      "imageUrl": "https://images.unsplash.com/photo-1602206148792-fabc2ad56519?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdW5kcmVzc3xlbnwwfHx8fDE3NTg4Nzg3MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sundress"
+    },
+    {
+      "id": "outfit-7",
+      "imageUrl": "https://images.unsplash.com/photo-1571682262898-48532c58b3a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxldmVuaW5nJTIwZ293bnxlbnwwfHx8fDE3NTg4Mzk4NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "evening gown"
+    },
+    {
+      "id": "outfit-8",
+      "imageUrl": "https://images.unsplash.com/photo-1500239038240-9b3b8bac73c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzZXF1aW4lMjB0b3B8ZW58MHx8fHwxNzU4ODc4NzI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sequin top"
+    },
+    {
+      "id": "outfit-9",
+      "imageUrl": "https://images.unsplash.com/photo-1601036572102-f8cd483c9518?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGVuaW0lMjBqYWNrZXR8ZW58MHx8fHwxNzU4NzgyOTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "denim jacket"
+    },
+    {
+      "id": "outfit-10",
+      "imageUrl": "https://images.unsplash.com/photo-1563178406-4cdc2923acbc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmbG9yYWwlMjBkcmVzc3xlbnwwfHx8fDE3NTg4NTYzMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "floral dress"
+    },
+    {
+      "id": "acc-1",
+      "imageUrl": "https://images.unsplash.com/photo-1707569590646-2a51751bb9ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnb2xkJTIwamh1bWthc3xlbnwwfHx8fDE3NTg4Nzg3MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold jhumkas"
+    },
+    {
+      "id": "acc-2",
+      "imageUrl": "https://images.unsplash.com/photo-1671714234279-63412506e5a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGVhdGhlciUyMHRvdGV8ZW58MHx8fHwxNzU4ODY1OTgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather tote"
+    },
+    {
+      "id": "acc-3",
+      "imageUrl": "https://images.unsplash.com/photo-1739997699581-6c0f4eccb257?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxldGhuaWMlMjBtb2phcml8ZW58MHx8fHwxNzU4ODc4NzI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ethnic mojari"
+    },
+    {
+      "id": "acc-4",
+      "imageUrl": "https://images.unsplash.com/photo-1589128777073-263566ae5e4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkaWFtb25kJTIwbmVja2xhY2V8ZW58MHx8fHwxNzU4ODA2OTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diamond necklace"
+    },
+    {
+      "id": "acc-5",
+      "imageUrl": "https://images.unsplash.com/photo-1718312267162-df826f8ce45f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGlsZXR0byUyMGhlZWxzfGVufDB8fHx8MTc1ODgyMDU0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stiletto heels"
+    },
+    {
+      "id": "acc-6",
+      "imageUrl": "https://images.unsplash.com/photo-1758188408858-0f5389c35f50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjbHV0Y2glMjBiYWd8ZW58MHx8fHwxNzU4ODc3MjgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clutch bag"
+    },
+    {
+      "id": "acc-7",
+      "imageUrl": "https://images.unsplash.com/photo-1608539733292-190446b22b83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdW5nbGFzc2VzfGVufDB8fHx8MTc1ODgxNDQ0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunglasses"
+    },
+    {
+      "id": "acc-8",
+      "imageUrl": "https://images.unsplash.com/photo-1625318880583-bfb5a1fa0202?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3ZWRnZSUyMHNhbmRhbHN8ZW58MHx8fHwxNzU4ODc4NzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedge sandals"
+    },
+    {
+      "id": "acc-9",
+      "imageUrl": "https://images.unsplash.com/photo-1644980379438-60fdfafb8e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxib2hvJTIwYnJhY2VsZXR8ZW58MHx8fHwxNzU4ODc4NzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "boho bracelet"
+    },
+    {
+      "id": "acc-10",
+      "imageUrl": "https://images.unsplash.com/photo-1704957205144-299bbf127891?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZWFybCUyMGVhcnJpbmdzfGVufDB8fHx8MTc1ODg3ODcyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pearl earrings"
+    },
+    {
+      "id": "acc-11",
+      "imageUrl": "https://images.unsplash.com/photo-1612239396116-4da3087f8f79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzaWx2ZXIlMjByaW5nfGVufDB8fHx8MTc1ODgyMjI3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silver ring"
+    },
+    {
+      "id": "acc-12",
+      "imageUrl": "https://images.unsplash.com/photo-1656859966845-1a2118828822?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxibG9jayUyMGhlZWxzfGVufDB8fHx8MTc1ODg3ODcyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "block heels"
+    },
+    {
+      "id": "acc-13",
+      "imageUrl": "https://images.unsplash.com/photo-1665703156759-8b8f66ff0397?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZW5kYW50JTIwbmVja2xhY2V8ZW58MHx8fHwxNzU4ODYwMjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pendant necklace"
+    },
+    {
+      "id": "acc-14",
+      "imageUrl": "https://images.unsplash.com/photo-1718622795525-2295971921ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcm9zc2JvZHklMjBiYWd8ZW58MHx8fHwxNzU4Nzg4NDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crossbody bag"
+    },
+    {
+      "id": "acc-15",
+      "imageUrl": "https://images.unsplash.com/photo-1643744642823-eccbd5f12486?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob29wJTIwZWFycmluZ3N8ZW58MHx8fHwxNzU4ODQ3Nzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hoop earrings"
+    },
+    {
+      "id": "np-1",
+      "imageUrl": "https://images.unsplash.com/photo-1590736945722-bf5c39bc6513?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZWQlMjBuYWlscG9saXNofGVufDB8fHx8MTc1ODg3ODcyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red nailpolish"
+    },
+    {
+      "id": "np-2",
+      "imageUrl": "https://images.unsplash.com/photo-1710359640426-10002e7b5841?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxudWRlJTIwbmFpbHBvbGlzaHxlbnwwfHx8fDE3NTg4Nzg3MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nude nailpolish"
+    },
+    {
+      "id": "np-3",
+      "imageUrl": "https://images.unsplash.com/photo-1643324897407-54f8ae049132?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnb2xkJTIwbmFpbHBvbGlzaHxlbnwwfHx8fDE3NTg4Nzg3MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold nailpolish"
+    },
+    {
+      "id": "np-4",
+      "imageUrl": "https://images.unsplash.com/photo-1661531673433-f41021f49644?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwaW5rJTIwbmFpbHBvbGlzaHxlbnwwfHx8fDE3NTg4Nzg3MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pink nailpolish"
+    },
+    {
+      "id": "np-5",
+      "imageUrl": "https://images.unsplash.com/photo-1596457792485-746d39f1794e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxibHVlJTIwbmFpbHBvbGlzaHxlbnwwfHx8fDE3NTg4Nzg3MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue nailpolish"
+    }
+  ]
 }
